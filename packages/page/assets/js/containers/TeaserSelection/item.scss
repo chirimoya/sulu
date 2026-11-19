@@ -86,6 +86,7 @@ $teaserSelectionMediaWidth: 25px;
     height: $teaserSelectionMediaHeight;
     width: $teaserSelectionMediaWidth;
     margin-right: 10px;
+    border-radius: var(--sulu-radius-sm);
 }
 
 .title {
@@ -97,7 +98,8 @@ $teaserSelectionMediaWidth: 25px;
 }
 
 .description {
-    font-size: 10px;
+    font-size: 12px;
+    color: var(--sulu-text-muted);
     margin-bottom: 5px;
 
     &:empty {
