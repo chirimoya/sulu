@@ -1,6 +1,6 @@
 @import '../../containers/Application/colors.scss';
 
-$dividerBackgroundColor: $silver;
-$dividerMargin: 40px;
-$dividerTopMargin: 50px;
-$dividerDescriptionColor: $scorpion;
+$dividerBackgroundColor: var(--sulu-border-default);
+$dividerMargin: 12px;
+$dividerTopMargin: 30px;
+$dividerDescriptionColor: var(--sulu-text-muted);
