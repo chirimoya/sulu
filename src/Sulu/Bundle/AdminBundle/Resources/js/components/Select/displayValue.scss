@@ -18,7 +18,9 @@ $disabledColor: $gray;
 $disabledBackgroundColor: $wildSand;
 
 $darkBorderRadius: var(--sulu-radius-md);
-$darkBorderColor: var(--sulu-border-default);
+
+/* light in toolbars, the field frame colour inside a form field (e.g. the type select of a block) */
+$darkBorderColor: var(--sulu-field-frame-color, var(--sulu-border-default));
 $darkColor: $black;
 $darkBackgroundColor: $white;
 

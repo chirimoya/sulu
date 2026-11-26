@@ -40,6 +40,10 @@ $transitionDuration: 200ms;
         }
     }
 
+    input:focus-visible + span {
+        box-shadow: var(--sulu-shadow-focus);
+    }
+
     input:checked + span {
         background: $color;
 

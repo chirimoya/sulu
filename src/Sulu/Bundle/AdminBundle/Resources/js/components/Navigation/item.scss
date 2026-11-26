@@ -1,9 +1,9 @@
 @import '../../containers/Application/colors.scss';
 
-$color: var(--sulu-text-nav);
-$mutedColor: var(--sulu-text-nav-muted);
+/* darker than the nav text tokens of the design system, which read too light for inactive items */
+$color: var(--sulu-text-label);
+$mutedColor: var(--sulu-n700);
 $activeColor: var(--sulu-color-ink);
-$activeMarkerColor: var(--sulu-color-primary);
 $activeBackgroundColor: var(--sulu-surface-nav-active);
 $hoverColor: var(--sulu-color-ink);
 $hoverBackgroundColor: rgb(31 30 28 / 5%);
@@ -37,6 +37,10 @@ $childHeight: 30px;
             background-color: $hoverBackgroundColor;
         }
 
+        &:focus-visible {
+            box-shadow: inset var(--sulu-shadow-focus);
+        }
+
         .icon {
             flex: 0 0 auto;
             width: var(--sulu-icon-size);
@@ -63,13 +67,11 @@ $childHeight: 30px;
         > .title {
             color: $activeColor;
             background-color: $activeBackgroundColor;
-            box-shadow: inset 3px 0 0 $activeMarkerColor;
         }
 
-        /* an item with an active child is only emphasized, the marker belongs to the child */
+        /* an item with an active child is only emphasized, the fill belongs to the child */
         &:has(.item.active) > .title {
             background-color: transparent;
-            box-shadow: none;
         }
     }
 

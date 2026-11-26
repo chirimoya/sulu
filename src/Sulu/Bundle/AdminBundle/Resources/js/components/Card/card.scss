@@ -1,12 +1,12 @@
 @import '../../containers/Application/colors.scss';
 
 $cardBackgroundColor: $white;
-$cardBorderColor: var(--sulu-border-default);
+$cardBorderColor: var(--sulu-border-control);
 
 .card {
     background-color: $cardBackgroundColor;
     border: 1px solid $cardBorderColor;
-    border-radius: var(--sulu-radius-lg);
+    border-radius: var(--sulu-radius-md);
     padding: var(--sulu-space-24);
     width: 100%;
 }

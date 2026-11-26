@@ -20,6 +20,12 @@ $urlInputDisabledBackgroundColor: $wildSand;
     background-color: $urlBackgroundColor;
     font-size: 14px;
     overflow: hidden;
+    transition: border-color .12s, box-shadow .12s;
+
+    &:focus-within {
+        border-color: var(--sulu-border-focus);
+        box-shadow: var(--sulu-shadow-focus);
+    }
 
     &.error {
         border-color: $urlErrorBorderColor;

@@ -28,7 +28,7 @@ $iconsTextColor: #1f1e1c;
     border-radius: var(--sulu-radius-lg);
     background: rgba($white, .5);
     text-align: center;
-    transition: border-color .15s ease;
+    transition: border-color .12s, background-color .12s;
     cursor: pointer;
 
     svg {

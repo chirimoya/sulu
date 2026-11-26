@@ -51,6 +51,24 @@ $iconColorActive: var(--sulu-color-primary);
 }
 
 .primary,
+.secondary,
+.icon {
+    &:focus-visible {
+        border-color: var(--sulu-border-focus);
+        box-shadow: var(--sulu-shadow-focus);
+    }
+}
+
+.link,
+.text {
+    border-radius: var(--sulu-radius-sm);
+
+    &:focus-visible {
+        box-shadow: var(--sulu-shadow-focus);
+    }
+}
+
+.primary,
 .secondary {
     font-size: $fontSize;
     border: $borderWidth solid;

@@ -1,7 +1,7 @@
 @import '../../containers/Application/colors.scss';
 @import './variables.scss';
 
-$tabTextColor: var(--sulu-n700);
+$tabTextColor: var(--sulu-text-label);
 $tabTextColorActive: var(--sulu-color-ink);
 $tabUnderlineBackgroundColor: var(--sulu-color-primary);
 $buttonHorizontalPadding: 20px;
@@ -36,6 +36,12 @@ $buttonSmallHorizontalPadding: 10px;
 
         &:hover {
             color: $tabTextColorActive;
+        }
+
+        &:focus-visible {
+            color: $tabTextColorActive;
+            border-radius: var(--sulu-radius-sm);
+            box-shadow: inset var(--sulu-shadow-focus);
         }
 
         /* Needed because we want to prevent the jump on font-weight changes */

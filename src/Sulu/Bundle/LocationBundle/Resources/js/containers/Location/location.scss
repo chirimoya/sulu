@@ -1,13 +1,13 @@
 @import 'sulu-admin-bundle/containers/Application/colors.scss';
 
-$locationMapBorderColor: var(--sulu-border-default);
+$locationMapBorderColor: var(--sulu-border-control);
 $locationLabelTextColor: var(--sulu-n700);
-$locationContentBackgroundColor: var(--sulu-n100);
+$locationContentBackgroundColor: var(--sulu-surface-field-header);
 $locationButtonTextColor: var(--sulu-n700);
 $locationButtonTextColorActive: var(--sulu-color-ink);
-$locationButtonBackgroundColor: var(--sulu-n100);
-$locationButtonBackgroundColorActive: var(--sulu-n200);
-$locationButtonMargin: 2px;
+$locationButtonBackgroundColor: var(--sulu-surface-field-header);
+$locationButtonBackgroundColorActive: var(--sulu-n150);
+$locationButtonMargin: 1px;
 
 .location-container {
     &.disabled {
@@ -19,14 +19,24 @@ $locationButtonMargin: 2px;
 .location-header {
     display: flex;
     justify-content: space-between;
-    height: 40px;
+    height: 36px;
     overflow: hidden;
-    border-radius: var(--sulu-radius-md);
-    margin-bottom: 10px;
+    border: 1px solid $locationMapBorderColor;
+
+    /* header and map are one field: the header carries the upper corners, the map the lower ones */
+    border-radius: var(--sulu-radius-md) var(--sulu-radius-md) 0 0;
+
+    /* shines through the gap between the button and the label */
+    background-color: $locationMapBorderColor;
+
+    /* without a location there is no map below */
+    &:last-child {
+        border-radius: var(--sulu-radius-md);
+    }
 }
 
 .location-header-button {
-    width: 40px;
+    width: 36px;
     color: $locationButtonTextColor;
     background-color: $locationButtonBackgroundColor;
     border: 0;
@@ -50,12 +60,13 @@ $locationButtonMargin: 2px;
     background-color: $locationContentBackgroundColor;
     font-size: 14px;
     color: $locationLabelTextColor;
-    padding: 0 16px;
+    padding: 0 12px;
 }
 
 .location-map {
-    border-radius: var(--sulu-radius-md);
+    border-radius: 0 0 var(--sulu-radius-md) var(--sulu-radius-md);
     border: 1px solid $locationMapBorderColor;
+    border-top: 0;
     height: 200px;
 
     /* unfortunately leaflet sets a z-index of 400 to its map, that would be higher than the z-index of our overlays */

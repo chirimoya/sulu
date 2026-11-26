@@ -4,8 +4,8 @@ $matrixBackgroundColor: $white;
 
 .matrix {
     background-color: $matrixBackgroundColor;
-    border: 1px solid var(--sulu-border-default);
-    border-radius: var(--sulu-radius-lg);
+    border: 1px solid var(--sulu-border-control);
+    border-radius: var(--sulu-radius-md);
     overflow: hidden;
     border-spacing: 0;
     width: 100%;

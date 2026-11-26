@@ -1,7 +1,7 @@
 @import '../../containers/Application/colors.scss';
 
 $collapsedTabTextColor: $black;
-$collapsedTabBackgroundColorActive: var(--sulu-surface-hover);
+$collapsedTabBackgroundColorActive: var(--sulu-n50);
 
 .collapsed-tab {
     position: relative;

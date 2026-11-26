@@ -4,9 +4,8 @@ $itemTextColor: var(--sulu-text-muted);
 $itemTextColorActive: var(--sulu-text-heading);
 
 .item {
-    font-family: var(--sulu-font-serif);
-    font-size: 26px;
-    font-weight: 400;
+    font-size: 24px;
+    font-weight: 600;
     letter-spacing: -.01em;
     line-height: 34px;
     color: $itemTextColor;

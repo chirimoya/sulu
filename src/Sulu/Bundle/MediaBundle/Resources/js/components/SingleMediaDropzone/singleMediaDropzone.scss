@@ -3,7 +3,7 @@
 $uploadIconColor: $scorpion;
 $uploadInfoTextColor: $scorpion;
 $uploadIndicatorBackgroundColor: rgba($alabaster, .8);
-$imageBorderColor: var(--sulu-border-default);
+$imageBorderColor: var(--sulu-border-control);
 $emptyBackgroundColor: $white;
 $emptyColor: var(--sulu-n300);
 $errorTextColor: $persianRed;
@@ -23,7 +23,7 @@ $mediaContainerBreakpoint: 520px;
     cursor: pointer;
     overflow: hidden;
     border: 1px solid $imageBorderColor;
-    border-radius: var(--sulu-radius-lg);
+    border-radius: var(--sulu-radius-md);
 
     &:hover,
     &.show-upload-indicator {

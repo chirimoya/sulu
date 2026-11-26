@@ -19,8 +19,6 @@ import '@fontsource/ibm-plex-sans/latin-400.css';
 import '@fontsource/ibm-plex-sans/latin-500.css';
 import '@fontsource/ibm-plex-sans/latin-600.css';
 import '@fontsource/ibm-plex-sans/latin-700.css';
-import '@fontsource/ibm-plex-serif/latin-400.css';
-import '@fontsource/ibm-plex-serif/latin-500.css';
 import './global.scss';
 import SnackbarContainer from '../../components/SnackbarContainer';
 import snackbarStore from '../../stores/snackbarStore';

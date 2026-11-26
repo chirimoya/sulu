@@ -1,7 +1,6 @@
 .header {
-    font-family: var(--sulu-font-serif);
-    font-size: 26px;
-    font-weight: 400;
+    font-size: 24px;
+    font-weight: 600;
     letter-spacing: -.01em;
     line-height: 32px;
     margin: 10px 0 80px;
@@ -10,8 +9,8 @@
     min-height: 50px;
 
     &.small {
-        font-family: var(--sulu-font-base);
         font-size: 14px;
+        font-weight: 400;
         letter-spacing: 0;
         line-height: 20px;
     }

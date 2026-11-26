@@ -11,6 +11,9 @@ $itemIconColorHover: var(--sulu-color-ink);
 /* the handle and the buttons stay in the first line of items being higher than this */
 $itemLineHeight: 40px;
 
+/* the same button as in a table row */
+$itemButtonSize: 28px;
+
 .item {
     display: flex;
     justify-content: space-between;
@@ -44,22 +47,28 @@ $itemLineHeight: 40px;
 }
 
 .buttons:not(:empty) {
-    margin-right: 10px;
+    margin-right: 6px;
 }
 
 .button {
     display: inline-flex;
     align-items: center;
-    height: $itemLineHeight;
-    border: 0;
-    padding: 0 10px 0 0;
+    justify-content: center;
+    width: $itemButtonSize;
+    height: $itemButtonSize;
+    margin: calc(($itemLineHeight - $itemButtonSize) / 2) 6px calc(($itemLineHeight - $itemButtonSize) / 2) 0;
+    border: 1px solid var(--sulu-border-default);
+    border-radius: var(--sulu-radius-md);
+    padding: 0;
     cursor: pointer;
-    color: $itemIconColor;
-    background-color: transparent;
-    transition: color .12s;
+    color: var(--sulu-n700);
+    background-color: var(--sulu-n0);
+    transition: background-color .12s, border-color .12s, color .12s;
 
     &:hover {
-        color: $itemIconColorHover;
+        background-color: var(--sulu-n50);
+        border-color: var(--sulu-border-control);
+        color: var(--sulu-color-ink);
     }
 }
 

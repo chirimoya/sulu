@@ -7,7 +7,7 @@ $labelColumnWidth: 50%;
  * The row's delete button mirrors the collapsible header's delete action, which sits left of the toggle:
  * same button size and the same distance from the card's right edge (header padding, toggle, gap).
  */
-$removeButtonSize: 32px;
+$removeButtonSize: 28px;
 $removeButtonIconSize: 14px;
 $removeButtonInset: 45px;
 
@@ -110,9 +110,9 @@ $cardInset: 20px;
 /* own styling instead of core's button-cell, whose hover-only opacity is list behaviour */
 .removeButton {
     cursor: pointer;
-    border: none;
-    background: none;
-    color: var(--sulu-n500);
+    border: 1px solid var(--sulu-border-default);
+    background: var(--sulu-n0);
+    color: var(--sulu-n700);
     border-radius: var(--sulu-radius-md);
     display: flex;
     align-items: center;
@@ -127,7 +127,8 @@ $cardInset: 20px;
     }
 
     &:hover:not(:disabled) {
-        background: var(--sulu-surface-hover);
+        background: var(--sulu-n50);
+        border-color: var(--sulu-border-control);
         color: $mineShaft;
     }
 }

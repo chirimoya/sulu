@@ -20,7 +20,7 @@ $placeholderColor: $dustyGray;
 $backgroundColor: $white;
 
 $darkInputBorderRadius: var(--sulu-radius-md);
-$darkInputBorderColor: var(--sulu-border-default);
+$darkInputBorderColor: var(--sulu-field-frame-color, var(--sulu-border-default));
 $darkInputColorCollapsed: $black;
 $darkInputColor: $black;
 $darkBackgroundColorCollapsed: $white;

@@ -15,6 +15,7 @@ $hotspotsFormRendererEmptyTabsLabelColor: $scorpion;
 
 .toolbar {
     display: flex;
+    background-color: var(--sulu-surface-field-header);
 }
 
 .empty-tabs-label {

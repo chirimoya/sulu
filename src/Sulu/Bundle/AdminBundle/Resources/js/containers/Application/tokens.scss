@@ -18,7 +18,7 @@
     --sulu-n300: #cfcac1;
     --sulu-n400: #8a877f;
     --sulu-n500: #6b6862;
-    --sulu-ctl: #949087;
+    --sulu-ctl: #a39e95;
     --sulu-n700: #5c5a55;
     --sulu-n900: #1f1e1c;
     --sulu-ok: #3f8f5a;
@@ -49,6 +49,7 @@
     --sulu-surface-popover-dark: var(--sulu-n900);
     --sulu-surface-tabs: var(--sulu-n50);
     --sulu-surface-table-header: var(--sulu-n50);
+    --sulu-surface-field-header: var(--sulu-n100);
     --sulu-surface-nav: var(--sulu-n100);
     --sulu-surface-nav-active: var(--sulu-n150);
     --sulu-surface-nav-dark: var(--sulu-navy);
@@ -127,5 +128,4 @@
 
     /* Typography */
     --sulu-font-base: 'IBM Plex Sans', system-ui, sans-serif;
-    --sulu-font-serif: 'IBM Plex Serif', georgia, serif;
 }

@@ -13,7 +13,7 @@
     max-height: 30px;
     border: none;
     position: relative;
-    transition: background-color .3s ease;
+    transition: background-color .12s;
 
     &--white {
         background-color: var(--sulu-surface-card);
@@ -31,7 +31,7 @@
     width: 30px;
     height: 30px;
     color: var(--sulu-color-primary);
-    transition: color .3s ease;
+    transition: color .12s;
     background: none;
     border: none;
     cursor: pointer;
