@@ -1,7 +1,7 @@
 @import '../../containers/Application/colors.scss';
 
 $collapsibleBackgroundColor: var(--sulu-surface-card);
-$collapsibleBorderColor: var(--sulu-border-default);
+$collapsibleBorderColor: var(--sulu-border-control);
 $collapsibleSeparatorColor: var(--sulu-border-hairline);
 $collapsibleHandleColor: var(--sulu-n400);
 $collapsibleHandleBackgroundColor: var(--sulu-n50);
@@ -12,14 +12,14 @@ $collapsibleIconSpacing: 20px;
 $collapsibleHeaderPadding: 20px;
 
 /* the buttons are bigger than their icons to be easy to hit, the overhang is taken off the spacing */
-$collapsibleButtonSize: 32px;
+$collapsibleButtonSize: 28px;
 $collapsibleButtonOverhang: calc(($collapsibleButtonSize - $collapsibleIconSize) / 2);
 
 .collapsible {
     display: flex;
     background-color: $collapsibleBackgroundColor;
     border: 1px solid $collapsibleBorderColor;
-    border-radius: var(--sulu-radius-lg);
+    border-radius: var(--sulu-radius-md);
     overflow: hidden;
 }
 
@@ -72,8 +72,8 @@ $collapsibleButtonOverhang: calc(($collapsibleButtonSize - $collapsibleIconSize)
 .action,
 .toggle {
     cursor: pointer;
-    border: none;
-    background: none;
+    border: 1px solid var(--sulu-border-default);
+    background: var(--sulu-n0);
     color: $collapsibleIconColor;
     font-size: $collapsibleIconSize;
     display: flex;
@@ -83,10 +83,11 @@ $collapsibleButtonOverhang: calc(($collapsibleButtonSize - $collapsibleIconSize)
     width: $collapsibleButtonSize;
     height: $collapsibleButtonSize;
     border-radius: var(--sulu-radius-md);
-    transition: background-color .12s, color .12s;
+    transition: background-color .12s, border-color .12s, color .12s;
 
     &:hover {
-        background-color: var(--sulu-n100);
+        background-color: var(--sulu-n50);
+        border-color: var(--sulu-border-control);
         color: var(--sulu-color-ink);
     }
 

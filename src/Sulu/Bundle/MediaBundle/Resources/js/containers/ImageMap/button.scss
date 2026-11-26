@@ -2,8 +2,8 @@
 
 $buttonTextColor: $scorpion;
 $buttonTextColorActive: var(--sulu-color-ink);
-$buttonBackgroundColor: $white;
-$buttonBackgroundColorActive: var(--sulu-surface-hover);
+$buttonBackgroundColor: var(--sulu-surface-field-header);
+$buttonBackgroundColorActive: var(--sulu-n150);
 $buttonBorderColor: var(--sulu-border-default);
 $buttonDisabledBackgroundColor: $wildSand;
 

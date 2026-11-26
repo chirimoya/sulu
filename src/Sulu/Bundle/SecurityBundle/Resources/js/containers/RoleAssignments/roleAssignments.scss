@@ -5,8 +5,8 @@ $roleAssignmentBackgroundColor: $white;
 .role-assignments {
     width: 100%;
     background: $roleAssignmentBackgroundColor;
-    border: 1px solid var(--sulu-border-default);
-    border-radius: var(--sulu-radius-lg);
+    border: 1px solid var(--sulu-border-control);
+    border-radius: var(--sulu-radius-md);
     border-spacing: 0;
     overflow: hidden;
     margin-top: 20px;

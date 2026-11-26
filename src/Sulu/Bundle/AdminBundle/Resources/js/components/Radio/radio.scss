@@ -23,6 +23,11 @@ $borderColor: var(--sulu-border-control);
     border: 1px solid $borderColor;
     background: $secondaryColor;
 
+    &:has(input:focus-visible) {
+        border-color: var(--sulu-border-focus);
+        box-shadow: var(--sulu-shadow-focus);
+    }
+
     &:has(input:checked) {
         border-color: $primaryColor;
     }

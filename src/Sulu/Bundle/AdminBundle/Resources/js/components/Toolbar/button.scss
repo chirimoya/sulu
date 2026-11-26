@@ -48,6 +48,11 @@ $buttonMarginVertical: calc(($toolbarHeight - $toolbarButtonHeight) / 2 - 1px);
         cursor: default;
     }
 
+    &:focus-visible {
+        border-color: var(--sulu-border-focus);
+        box-shadow: var(--sulu-shadow-focus);
+    }
+
     &.small {
         max-width: $smallSelectWidth;
         overflow: hidden;

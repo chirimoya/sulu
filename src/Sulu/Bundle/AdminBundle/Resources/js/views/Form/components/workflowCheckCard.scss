@@ -11,7 +11,7 @@ $overlayContentHeight: 436px;
     gap: 16px;
     max-height: $overlayContentHeight;
     overflow: auto;
-    padding: 24px $viewPaddingHorizontal;
+    padding: $viewPaddingVertical $viewPaddingHorizontal;
     width: $overlayWidth;
 }
 

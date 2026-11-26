@@ -62,6 +62,11 @@ $borderRadius: var(--sulu-radius-sm);
         }
     }
 
+    input:focus-visible + span {
+        border-color: var(--sulu-border-focus);
+        box-shadow: var(--sulu-shadow-focus);
+    }
+
     input:disabled + span {
         border-color: $disabledColor;
         color: $disabledColor;

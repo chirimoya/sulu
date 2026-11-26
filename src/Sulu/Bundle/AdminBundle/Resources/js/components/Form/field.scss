@@ -10,6 +10,10 @@ $errorLabelBackgroundColor: $roman;
 $errorLabelHeight: 16px;
 
 .field {
+    /* every frame inside a form field has the same colour, also the ones of components used outside of forms */
+    --sulu-field-frame-color: var(--sulu-border-control);
+    --sulu-field-frame-radius: var(--sulu-radius-md);
+
     margin-bottom: calc($fieldMarginBottom - $errorLabelHeight);
 }
 

@@ -1,13 +1,15 @@
 @import '../../containers/Application/colors.scss';
 
 $labelTextColor: var(--sulu-n700);
-$contentBackgroundColor: var(--sulu-n100);
-$borderColor: var(--sulu-border-default);
+
+/* the header of a field has the same fill as the toolbar of the text editor */
+$contentBackgroundColor: var(--sulu-surface-field-header);
+$borderColor: var(--sulu-border-control);
 
 .header {
     display: flex;
     justify-content: space-between;
-    height: 40px;
+    height: 36px;
     overflow: hidden;
     border: 1px solid $borderColor;
     border-radius: var(--sulu-radius-md) var(--sulu-radius-md) 0 0;
@@ -33,7 +35,7 @@ $borderColor: var(--sulu-border-default);
     background-color: $contentBackgroundColor;
     font-size: 13px;
     color: $labelTextColor;
-    padding: 0 16px;
+    padding: 0 12px;
     position: relative;
 }
 

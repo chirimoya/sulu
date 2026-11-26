@@ -1,7 +1,7 @@
 @import '../../containers/Application/colors.scss';
 
 $blockBackgroundColor: var(--sulu-surface-card);
-$blockBorderColor: var(--sulu-border-default);
+$blockBorderColor: var(--sulu-border-control);
 $blockSeparatorColor: var(--sulu-border-hairline);
 $blockHandleColor: var(--sulu-n400);
 $blockHandleBackgroundColor: var(--sulu-n50);
@@ -15,7 +15,7 @@ $blockPadding: 20px;
     display: flex;
     background-color: $blockBackgroundColor;
     border: 1px solid $blockBorderColor;
-    border-radius: var(--sulu-radius-lg);
+    border-radius: var(--sulu-radius-md);
     transition: border-color .12s, box-shadow .12s;
 
     &:not(.expanded) {
@@ -36,7 +36,7 @@ $blockPadding: 20px;
         }
 
         .icons {
-            border-right: 1px solid $blockBorderColor;
+            border-right: 1px solid $blockSeparatorColor;
             margin-right: 10px;
         }
     }
@@ -70,7 +70,7 @@ $blockPadding: 20px;
     border-right: 1px solid $blockSeparatorColor;
 
     /* the block must not clip its content (dropdowns of the text editor), so the handle rounds its own corners */
-    border-radius: calc(var(--sulu-radius-lg) - 1px) 0 0 calc(var(--sulu-radius-lg) - 1px);
+    border-radius: calc(var(--sulu-radius-md) - 1px) 0 0 calc(var(--sulu-radius-md) - 1px);
     overflow: hidden;
     width: fit-content;
 

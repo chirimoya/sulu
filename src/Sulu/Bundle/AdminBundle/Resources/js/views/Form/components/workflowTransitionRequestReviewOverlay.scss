@@ -7,7 +7,7 @@ $overlayContentHeight: 436px;
 .comment-body {
     box-sizing: border-box;
     max-height: $overlayContentHeight;
-    padding: 24px $viewPaddingHorizontal;
+    padding: $viewPaddingVertical $viewPaddingHorizontal;
     width: $overlayWidth;
 }
 

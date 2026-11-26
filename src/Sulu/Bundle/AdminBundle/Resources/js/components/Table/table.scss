@@ -1,8 +1,9 @@
 @import '../../containers/Application/colors.scss';
 
-$containerBorderColor: var(--sulu-border-default);
+/* inside a form field the table takes the frame colour of the fields, see Form/field.scss */
+$containerBorderColor: var(--sulu-field-frame-color, var(--sulu-border-default));
 $containerBackgroundColor: var(--sulu-surface-card);
-$containerBorderRadius: var(--sulu-radius-lg);
+$containerBorderRadius: var(--sulu-field-frame-radius, var(--sulu-radius-lg));
 $headerTextColor: var(--sulu-text-muted);
 $headerCellBackgroundColor: var(--sulu-surface-table-header);
 $headerCellBorderColor: var(--sulu-border-default);
@@ -12,7 +13,6 @@ $cellBackgroundColorHover: var(--sulu-surface-hover);
 $cellBackgroundColorSelected: var(--sulu-n100);
 $cellBackgroundColorSelectedHover: var(--sulu-n150);
 $cellBorderColor: var(--sulu-border-hairline);
-$rowMarkerColor: var(--sulu-color-primary);
 $buttonCellColor: var(--sulu-n700);
 $buttonCellColorHover: var(--sulu-color-ink);
 $buttonCellBackgroundColor: var(--sulu-n0);
@@ -143,15 +143,11 @@ $buttonCellWidth: 44px;
         }
     }
 
-    /* only a selected row carries the marker bar; it gets one step darker under the pointer */
+    /* a selected row gets one step darker under the pointer */
     &.selected {
         .cell,
         .button-cell {
             background-color: $cellBackgroundColorSelected;
-        }
-
-        > :first-child {
-            box-shadow: inset 3px 0 0 $rowMarkerColor;
         }
     }
 
@@ -256,12 +252,12 @@ $buttonCellWidth: 44px;
 }
 
 .table-placeholder-icon {
-    font-size: 38px;
+    font-size: 28px;
 }
 
 .table-placeholder-text {
-    margin-top: 15px;
-    font-size: 14px;
+    margin-top: 12px;
+    font-size: 15px;
     font-weight: 500;
 }
 

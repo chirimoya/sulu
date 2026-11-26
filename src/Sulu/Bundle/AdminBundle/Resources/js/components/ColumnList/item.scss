@@ -2,14 +2,13 @@
 
 $itemBackgroundColorSelected: var(--sulu-n100);
 $itemBackgroundColorSelectedHover: var(--sulu-n150);
-$itemMarkerColor: var(--sulu-color-primary);
 $itemBackgroundColorHover: var(--sulu-n50);
 $itemBackgroundColorChecked: var(--sulu-n100);
 $itemBackgroundColorCheckedHover: var(--sulu-n150);
 $itemColorDisabled: var(--sulu-text-muted);
 $itemButtonColor: var(--sulu-n700);
 $itemButtonColorHover: var(--sulu-color-ink);
-$itemButtonSize: 26px;
+$itemButtonSize: 28px;
 $itemCheckboxSize: 16px;
 $itemIconColor: var(--sulu-text-muted);
 
@@ -34,10 +33,9 @@ $itemHeight: 40px;
         padding: 0 10px;
     }
 
-    /* the active item carries the marker bar, which tells it apart from an item checked for a selection */
+    /* the active item is told apart from one checked for a selection by its weight and the checkbox */
     &.active {
         background: $itemBackgroundColorSelected;
-        box-shadow: inset 3px 0 0 $itemMarkerColor;
         font-weight: 500;
     }
 
