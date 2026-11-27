@@ -9,7 +9,10 @@ $textEditorFontFamily: $baseFontFamily;
 $textEditorButtonMinSize: 20px;
 $textEditorBorderRadius: 8px;
 $textEditorBackgroundColor: var(--sulu-surface-field-header);
-$textEditorDarkBackgroundColor: var(--sulu-n200);
+
+/* an active toolbar button has to stand out on the n100 toolbar */
+$textEditorDarkBackgroundColor: var(--sulu-n300);
+$textEditorButtonBorderRadius: var(--sulu-radius-sm);
 $textEditorBorderColor: var(--sulu-border-control);
 $textEditorDarkBorderColor: var(--sulu-border-default);
 $textEditorButtonHoverBackgroundColor: var(--sulu-n150);
@@ -97,12 +100,14 @@ $textEditorUnpublishedLinkColor: $gold;
             padding: 5px 10px;
 
             &.ck-toolbar_vertical > .ck-toolbar__items > .ck {
-                border-radius: $textEditorBorderRadius !important;
+                border-radius: $textEditorButtonBorderRadius !important;
             }
         }
 
+        /* the small toolbar buttons take the small radius, the 8px of the editor frame makes them look round */
+        .ck.ck-toolbar .ck.ck-button,
         .ck.ck-dropdown > .ck-button.ck-dropdown__button.ck-on {
-            border-radius: $textEditorBorderRadius !important;
+            border-radius: $textEditorButtonBorderRadius !important;
         }
 
         /* dropdown panels are menus: all corners rounded, a small gap to the button and the menu shadow */

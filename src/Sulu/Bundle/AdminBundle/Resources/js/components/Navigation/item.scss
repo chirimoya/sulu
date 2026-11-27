@@ -73,6 +73,10 @@ $childHeight: 30px;
         &:has(.item.active) > .title {
             background-color: transparent;
         }
+
+        &:has(.item.active) > .title:hover {
+            background-color: $hoverBackgroundColor;
+        }
     }
 
     /* Child */
