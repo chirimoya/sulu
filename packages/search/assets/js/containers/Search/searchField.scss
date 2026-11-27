@@ -13,7 +13,17 @@ $searchFieldHintColor: var(--sulu-text-muted);
     max-width: 820px;
     height: 40px;
     background: $searchFieldBackgroundColor;
+
+    /* the frame and the focus ring go around the whole field, the resource button included */
+    border: 1px solid $searchFieldBorderColor;
     border-radius: $searchFieldBorderRadius;
+    overflow: hidden;
+    transition: border-color .12s, box-shadow .12s;
+
+    &:focus-within {
+        border-color: var(--sulu-border-focus);
+        box-shadow: var(--sulu-shadow-focus);
+    }
 }
 
 .search-resource-button {
@@ -21,7 +31,6 @@ $searchFieldHintColor: var(--sulu-text-muted);
     background: $searchFieldIndexButtonBackgroundColor;
     color: $searchFieldIndexButtonColor;
     border: none;
-    border-radius: $searchFieldBorderRadius 0 0 $searchFieldBorderRadius;
     height: 100%;
     width: 140px;
     font-size: 13px;
@@ -36,23 +45,10 @@ $searchFieldHintColor: var(--sulu-text-muted);
     width: 100%;
 }
 
-.input-container,
-.input {
-    border-radius: 0 $searchFieldBorderRadius $searchFieldBorderRadius 0;
-}
-
 .input-container {
     display: flex;
     align-items: center;
     width: 100%;
-    border: 1px solid $searchFieldBorderColor;
-    border-left: none;
-    transition: border-color .12s, box-shadow .12s;
-
-    &:focus-within {
-        border-color: var(--sulu-border-focus);
-        box-shadow: var(--sulu-shadow-focus);
-    }
 }
 
 .input {
