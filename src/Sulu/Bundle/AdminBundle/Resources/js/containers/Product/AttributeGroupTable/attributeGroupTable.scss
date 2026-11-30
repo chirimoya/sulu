@@ -1,6 +1,8 @@
 @import '../../../containers/Application/colors.scss';
 
-$rowHeight: 44px;
+/* the heights of the standard table, see components/Table */
+$rowHeight: 48px;
+$headerRowHeight: 40px;
 $labelColumnWidth: 50%;
 
 /*
@@ -66,10 +68,14 @@ $cardInset: 20px;
         border-spacing: 0;
     }
 
-    tr,
-    th,
+    tbody tr,
     td {
         height: $rowHeight;
+    }
+
+    thead tr,
+    th {
+        height: $headerRowHeight;
     }
 
     /* core's 250px cap would keep the label column from reaching its share */

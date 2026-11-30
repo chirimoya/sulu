@@ -23,9 +23,8 @@ $buttonCellBackgroundColorActive: var(--sulu-n100);
 $buttonCellButtonSize: 28px;
 $buttonCellColorDisabled: var(--sulu-n300);
 $emptyMessageColor: var(--sulu-text-muted);
-$rowHeight: 52px;
+$rowHeight: 48px;
 $headerRowHeight: 40px;
-$rowHeightFlat: 48px;
 $paddingCell: 4px;
 $paddingCellHorizontal: 16px;
 $borderWidth: 1px;
@@ -261,26 +260,11 @@ $buttonCellWidth: 44px;
     font-weight: 500;
 }
 
-/* the dark and the light skin share the look of the table card */
+/* all skins share the look of the table card and its row heights */
 .dark,
-.light {
+.light,
+.flat {
     .header {
         color: $headerTextColor;
-    }
-}
-
-/* the flat skin is the same card as the other skins, only with lower rows */
-.flat {
-    .row {
-        height: $rowHeightFlat;
-    }
-
-    .cell,
-    .button-cell {
-        height: $rowHeightFlat;
-    }
-
-    .cell-content {
-        min-height: calc($rowHeightFlat - $paddingCell * 2 - $borderWidth);
     }
 }
