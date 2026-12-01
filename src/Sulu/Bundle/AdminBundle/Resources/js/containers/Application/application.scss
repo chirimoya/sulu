@@ -58,7 +58,7 @@
     transition: box-shadow .2s;
 
     &.scrolled {
-        box-shadow: 0 4px 12px rgb(31 30 28 / 10%);
+        box-shadow: var(--sulu-shadow-menu);
     }
 }
 

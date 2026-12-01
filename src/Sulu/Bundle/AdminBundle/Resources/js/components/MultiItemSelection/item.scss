@@ -1,10 +1,10 @@
 @import '../../containers/Application/colors.scss';
 
-$itemBackgroundColor: $white;
-$disabledItemBackgroundColor: $wildSand;
+$itemBackgroundColor: var(--sulu-n0);
+$disabledItemBackgroundColor: var(--sulu-n50);
 
-$itemColor: $black;
-$disabledItemColor: $gray;
+$itemColor: var(--sulu-n900);
+$disabledItemColor: var(--sulu-n500);
 $itemIconColor: var(--sulu-n500);
 $itemIconColorHover: var(--sulu-color-ink);
 
@@ -13,6 +13,10 @@ $itemLineHeight: 40px;
 
 /* the same button as in a table row */
 $itemButtonSize: 28px;
+
+/* the width of a button of the header and of the grip icon */
+$itemHandleWidth: 36px;
+$itemGripSize: 14px;
 
 .item {
     display: flex;
@@ -77,10 +81,11 @@ $itemButtonSize: 28px;
     align-items: center;
     gap: 6px;
     flex-shrink: 0;
-    min-width: 56px;
     height: $itemLineHeight;
     border: 0;
-    padding: 0 0 0 16px;
+
+    /* centres the grip below the button of the header, the index follows right after it */
+    padding: 0 0 0 calc(($itemHandleWidth - $itemGripSize) / 2);
     color: $itemIconColor;
 
     /* pressing the handle must not start a text selection, which the drag would then extend over the page */
@@ -92,6 +97,8 @@ $itemButtonSize: 28px;
 }
 
 .index {
+    /* wide enough for two digits, so that the titles of all rows start at the same position */
+    min-width: 18px;
     font-size: 13px;
     font-variant-numeric: tabular-nums;
 }

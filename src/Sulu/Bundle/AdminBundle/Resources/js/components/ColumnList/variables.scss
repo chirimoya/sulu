@@ -1,6 +1,6 @@
 @import '../../containers/Application/colors.scss';
 
-$columnListBackgroundColor: $white;
+$columnListBackgroundColor: var(--sulu-n0);
 $columnBorderColor: var(--sulu-border-default);
 $columnSeparatorColor: var(--sulu-border-hairline);
 $columnBorderWidth: 1px;

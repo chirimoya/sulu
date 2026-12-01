@@ -1,11 +1,11 @@
 @import 'sulu-admin-bundle/containers/Application/colors.scss';
 
-$buttonTextColor: $scorpion;
+$buttonTextColor: var(--sulu-n700);
 $buttonTextColorActive: var(--sulu-color-ink);
 $buttonBackgroundColor: var(--sulu-surface-field-header);
 $buttonBackgroundColorActive: var(--sulu-n150);
 $buttonBorderColor: var(--sulu-border-default);
-$buttonDisabledBackgroundColor: $wildSand;
+$buttonDisabledBackgroundColor: var(--sulu-n50);
 
 .button {
     width: 40px;

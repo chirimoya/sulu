@@ -22,11 +22,11 @@ $disabledBackground: var(--sulu-n100);
 $disabledBorder: var(--sulu-border-default);
 $disabledColor: var(--sulu-text-muted);
 
-$linkColor: $black;
-$linkDisabledColor: $silverChalice;
+$linkColor: var(--sulu-n900);
+$linkDisabledColor: var(--sulu-n400);
 
-$textColor: $black;
-$textDisabledColor: $silverChalice;
+$textColor: var(--sulu-n900);
+$textDisabledColor: var(--sulu-n400);
 
 $iconFontSize: 14px;
 $iconHeight: 34px;

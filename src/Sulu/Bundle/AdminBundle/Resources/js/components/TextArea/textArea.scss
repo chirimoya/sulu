@@ -1,11 +1,11 @@
 @import '../../containers/Application/colors.scss';
 
-$textareaDisabledColor: $gray;
-$textareaDisabledBackgroundColor: $wildSand;
+$textareaDisabledColor: var(--sulu-n500);
+$textareaDisabledBackgroundColor: var(--sulu-n50);
 $textareaBorderColor: var(--sulu-border-control);
-$textareaErrorBorderColor: $persianRed;
-$textareaBackgroundColor: $white;
-$textareaColor: $black;
+$textareaErrorBorderColor: var(--sulu-err);
+$textareaBackgroundColor: var(--sulu-n0);
+$textareaColor: var(--sulu-n900);
 
 .text-area {
     width: 100%;

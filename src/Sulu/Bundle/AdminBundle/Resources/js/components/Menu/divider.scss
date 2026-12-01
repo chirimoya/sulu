@@ -1,6 +1,6 @@
 @import '../../containers/Application/colors.scss';
 
-$dividerBackgroundColor: $frenchGray;
+$dividerBackgroundColor: var(--sulu-n300);
 
 .divider {
     width: 100%;

@@ -1,9 +1,9 @@
 @import '../../containers/Application/colors.scss';
 
-$itemColor: $black;
+$itemColor: var(--sulu-n900);
 $itemBackgroundColorHover: var(--sulu-n50);
 $itemBackgroundColorActive: var(--sulu-n100);
-$disabledColor: $silver;
+$disabledColor: var(--sulu-n300);
 
 .item {
     background: none;

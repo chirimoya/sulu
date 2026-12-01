@@ -1,7 +1,7 @@
 @import '../../containers/Application/colors.scss';
 
 $characterCounterColor: var(--sulu-text-muted);
-$characterCounterExceededColor: $persianRed;
+$characterCounterExceededColor: var(--sulu-err);
 
 .character-counter {
     color: $characterCounterColor;

@@ -1,6 +1,6 @@
 @import '../Application/colors.scss';
 
-$errorColor: $roman;
+$errorColor: var(--sulu-err);
 
 .form {
     width: 100%;

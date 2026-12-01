@@ -1,7 +1,7 @@
 @import '../../containers/Application/colors.scss';
 
-$progressbarTextColor: $shakespeare;
-$progressbarStrokeColor: $shakespeare;
+$progressbarTextColor: var(--sulu-navy);
+$progressbarStrokeColor: var(--sulu-navy);
 $progressbarBackgroundColor: rgba($alabaster, .8);
 
 .root {

@@ -1,7 +1,7 @@
 @import '../../containers/Application/colors.scss';
 @import './variables.scss';
 
-$collapsedTabListTransparentBackgroundColor: $white;
+$collapsedTabListTransparentBackgroundColor: var(--sulu-n0);
 
 .collapsed-tab-list {
     list-style: none;

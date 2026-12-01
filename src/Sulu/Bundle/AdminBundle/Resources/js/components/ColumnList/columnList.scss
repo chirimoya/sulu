@@ -1,7 +1,7 @@
 @import '../../containers/Application/colors.scss';
 @import './variables.scss';
 
-$columnListContainerTextColor: $black;
+$columnListContainerTextColor: var(--sulu-n900);
 
 :export {
     column-width: $columnWidth;
@@ -24,11 +24,15 @@ $columnListContainerTextColor: $black;
     overflow-x: auto;
     overflow-y: hidden;
     border: $columnBorder;
-    border-radius: $columnListBorderRadius;
+
+    /* a container filled completely by the list (e.g. an overlay) takes the frame away with these properties */
+    border-left-width: var(--sulu-column-list-side-border-width, $columnBorderWidth);
+    border-right-width: var(--sulu-column-list-side-border-width, $columnBorderWidth);
+    border-radius: var(--sulu-column-list-radius, $columnListBorderRadius);
 
     /* the toolbar starts after the rounding, therefore the corner stays rounded below the toolbar */
     &.first-visible-column-active {
-        border-top-left-radius: $columnListBorderRadius;
+        border-top-left-radius: var(--sulu-column-list-radius, $columnListBorderRadius);
     }
 
     &.last-visible-column-active {

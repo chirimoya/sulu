@@ -2,16 +2,18 @@
 @import './variables.scss';
 
 $labelColor: var(--sulu-text-muted);
-$labelDarkColor: $silver;
-$labelErrorColor: $roman;
-$errorLabelColor: $persianRed;
-$errorLabelBackgroundColor: $roman;
+$labelDarkColor: var(--sulu-n300);
+$labelErrorColor: var(--sulu-err);
+$errorLabelColor: var(--sulu-err);
+$errorLabelBackgroundColor: var(--sulu-err);
 
 $errorLabelHeight: 16px;
 
 .field {
-    /* every frame inside a form field has the same colour, also the ones of components used outside of forms */
+    /* inside a form field inputs have the control border and containers (blocks, lists, tables) a lighter one,
+       this also applies to components that are used outside of forms as well */
     --sulu-field-frame-color: var(--sulu-border-control);
+    --sulu-field-container-color: var(--sulu-border-container);
     --sulu-field-frame-radius: var(--sulu-radius-md);
 
     margin-bottom: calc($fieldMarginBottom - $errorLabelHeight);

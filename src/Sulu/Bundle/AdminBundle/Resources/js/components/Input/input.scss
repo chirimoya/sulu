@@ -1,9 +1,9 @@
 @import '../../containers/Application/colors.scss';
 
 $inputBorderColor: var(--sulu-border-control);
-$inputErrorBorderColor: $persianRed;
-$inputDisabledColor: $gray;
-$inputDisabledBackgroundColor: $wildSand;
+$inputErrorBorderColor: var(--sulu-err);
+$inputDisabledColor: var(--sulu-n500);
+$inputDisabledBackgroundColor: var(--sulu-n50);
 $inputBorderWidth: 1px;
 $inputBorderRadius: var(--sulu-radius-md);
 $inputHeight: 36px;
@@ -11,21 +11,21 @@ $inputHeadlineHeight: 44px;
 $inputFocusBorderColor: var(--sulu-border-focus);
 $inputFocusShadow: var(--sulu-shadow-focus);
 $darkInputHeight: 34px;
-$inputColor: $black;
+$inputColor: var(--sulu-n900);
 $inputPrependWidth: 32px;
 $inputHeadlinePrependWidth: 42px;
-$iconColor: $dustyGray;
+$iconColor: var(--sulu-n500);
 $iconBorderPadding: 5px;
-$placeholderColor: $dustyGray;
-$backgroundColor: $white;
+$placeholderColor: var(--sulu-n500);
+$backgroundColor: var(--sulu-n0);
 
 $darkInputBorderRadius: var(--sulu-radius-md);
 $darkInputBorderColor: var(--sulu-field-frame-color, var(--sulu-border-default));
-$darkInputColorCollapsed: $black;
-$darkInputColor: $black;
-$darkBackgroundColorCollapsed: $white;
-$darkBackgroundColor: $white;
-$darkIconColor: $doveGray;
+$darkInputColorCollapsed: var(--sulu-n900);
+$darkInputColor: var(--sulu-n900);
+$darkBackgroundColorCollapsed: var(--sulu-n0);
+$darkBackgroundColor: var(--sulu-n0);
+$darkIconColor: var(--sulu-n500);
 
 .input {
     border: $inputBorderWidth solid $inputBorderColor;

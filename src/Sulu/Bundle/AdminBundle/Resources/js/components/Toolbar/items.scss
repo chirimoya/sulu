@@ -3,7 +3,7 @@
 
 $itemsBackgroundLightColor: transparent;
 $itemsBackgroundDarkColor: transparent;
-$itemsContainerBorderLightColor: $gallery;
+$itemsContainerBorderLightColor: var(--sulu-border-hairline);
 $itemsContainerBorderDarkColor: rgba($silverChalice, .25);
 
 $itemsContainerBorderLight: 1px $itemsContainerBorderLightColor solid;

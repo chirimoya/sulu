@@ -8,18 +8,18 @@
     padding: 12px 20px;
 
     & + & {
-        border-top: 1px solid $mercury;
+        border-top: 1px solid var(--sulu-n200);
     }
 }
 
 .label {
-    color: $doveGray;
+    color: var(--sulu-n500);
     font-size: 13px;
     margin: 0 0 4px;
 }
 
 .value {
-    color: $mineShaft;
+    color: var(--sulu-n900);
     font-size: 14px;
     line-height: 20px;
     margin: 0;

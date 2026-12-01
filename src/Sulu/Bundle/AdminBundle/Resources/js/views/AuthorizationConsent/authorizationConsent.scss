@@ -2,10 +2,10 @@
 @import '../../containers/Application/variables.scss';
 
 $borderColor: var(--sulu-border-default);
-$contentBackgroundColor: $white;
+$contentBackgroundColor: var(--sulu-n0);
 $descriptionColor: var(--sulu-text-muted);
-$scopeBackgroundColor: $alabaster;
-$textColor: $mineShaft;
+$scopeBackgroundColor: var(--sulu-n50);
+$textColor: var(--sulu-n900);
 
 .authorization-consent {
     display: flex;
@@ -27,9 +27,9 @@ $textColor: $mineShaft;
 
     h1 {
         margin: 0 0 16px;
-        font-size: 26px;
-        line-height: 34px;
-        font-weight: 400;
+        font-size: 24px;
+        line-height: 32px;
+        font-weight: 600;
     }
 
     h2 {

@@ -11,19 +11,19 @@ $buttonBackgroundLightColorActive: var(--sulu-n100);
 $buttonTextLightColorDisabled: var(--sulu-text-muted);
 $buttonBackgroundLightColorDisabled: var(--sulu-n100);
 $buttonIconLightColorDisabled: var(--sulu-n400);
-$buttonTextDarkColor: $white;
-$buttonTextDarkColorActive: $white;
-$buttonTextDarkColorDisabled: $stormGray;
-$buttonActiveBackgroundDarkColor: $mirage;
+$buttonTextDarkColor: var(--sulu-n0);
+$buttonTextDarkColorActive: var(--sulu-n0);
+$buttonTextDarkColorDisabled: var(--sulu-n500);
+$buttonActiveBackgroundDarkColor: var(--sulu-n900);
 $primaryTextColor: var(--sulu-color-primary-contrast);
 $primaryBackgroundColor: var(--sulu-color-primary);
 $primaryBackgroundColorHover: var(--sulu-color-primary-hover);
 $primaryTextColorDisabled: var(--sulu-text-muted);
 $primaryBackgroundColorDisabled: var(--sulu-n100);
 $primaryBorderColorDisabled: var(--sulu-border-default);
-$plainBackgroundColorHover: rgb(31 30 28 / 6%);
-$successColor: $white;
-$successBackgroundColor: $mantis;
+$plainBackgroundColorHover: var(--sulu-n150);
+$successColor: var(--sulu-n0);
+$successBackgroundColor: var(--sulu-ok);
 $buttonMarginVertical: calc(($toolbarHeight - $toolbarButtonHeight) / 2 - 1px);
 
 .button {
@@ -103,7 +103,7 @@ $buttonMarginVertical: calc(($toolbarHeight - $toolbarButtonHeight) / 2 - 1px);
     color: $buttonTextLightColor;
     background-color: $buttonBackgroundLightColor;
     border-color: $buttonBorderLightColor;
-    box-shadow: 0 1px 1px rgb(31 30 28 / 4%);
+    box-shadow: var(--sulu-shadow-control);
 
     .icon,
     .dropdown-icon {

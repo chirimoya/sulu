@@ -9,7 +9,7 @@ $activeBackgroundColor: var(--sulu-surface-nav-active);
 $backgroundColor: var(--sulu-surface-nav);
 $borderColor: var(--sulu-border-default);
 $hoverColor: var(--sulu-color-ink);
-$hoverBackgroundColor: rgb(31 30 28 / 5%);
+$hoverBackgroundColor: var(--sulu-n150);
 $headerHeight: 36px;
 
 .navigation {

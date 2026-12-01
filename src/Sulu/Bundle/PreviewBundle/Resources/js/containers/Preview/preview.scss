@@ -1,6 +1,6 @@
 @import 'sulu-admin-bundle/containers/Application/colors.scss';
 
-$previewBackgroundColor: $white;
+$previewBackgroundColor: var(--sulu-n0);
 $toolbarHeight: 56px;
 $previewSmartphoneWidth: 431px;
 $previewSmartphoneHeight: 887px;

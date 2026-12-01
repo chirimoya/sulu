@@ -3,9 +3,9 @@
 $backdropColor: rgba($black, .6);
 $rectangleBackgroundWithBackdrop: transparent;
 $rectangleBackgroundWithoutBackdrop: $backdropColor;
-$borderColor: $white;
+$borderColor: var(--sulu-n0);
 $borderSize: 2px;
-$minSizeNotificationColor: $white;
+$minSizeNotificationColor: var(--sulu-n0);
 $labelColor: $white;
 $labelColorDisabled: rgba($labelColor, .5);
 $resizeHandleBoxShadowColor: rgba($black, .3);

@@ -1,9 +1,9 @@
 @import '../Application/colors.scss';
 
-$exceptionColor: $white;
-$exceptionBackgroundColor: $roman;
-$exceptionBorderColor: $persianRed;
-$exceptionBorderColor: $persianRed;
+$exceptionColor: var(--sulu-n0);
+$exceptionBackgroundColor: var(--sulu-err);
+$exceptionBorderColor: var(--sulu-err);
+$exceptionBorderColor: var(--sulu-err);
 
 .field-container {
     min-height: 36px;

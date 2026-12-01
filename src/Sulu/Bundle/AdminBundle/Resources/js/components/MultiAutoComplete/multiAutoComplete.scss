@@ -1,12 +1,12 @@
 @import '../../containers/Application/colors.scss';
 
-$multiAutoCompleteBackgroundColor: $white;
+$multiAutoCompleteBackgroundColor: var(--sulu-n0);
 $multiAutoCompleteBorderColor: var(--sulu-border-control);
-$multiAutoCompleteIconColor: $dustyGray;
+$multiAutoCompleteIconColor: var(--sulu-n500);
 $multiAutoCompleteHeight: 36px;
 
-$multiAutoCompleteDisabledColor: $gray;
-$multiAutoCompleteDisabledBackgroundColor: $wildSand;
+$multiAutoCompleteDisabledColor: var(--sulu-n500);
+$multiAutoCompleteDisabledBackgroundColor: var(--sulu-n50);
 
 .multi-auto-complete {
     background-color: $multiAutoCompleteBackgroundColor;

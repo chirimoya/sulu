@@ -4,7 +4,7 @@ $mediaCardBorderColor: var(--sulu-border-default);
 $headerBackgroundColor: var(--sulu-surface-card);
 $metaInfoTextColor: var(--sulu-text-muted);
 $coverBackgroundColor: rgba($black, .5);
-$coverIconTextColor: $white;
+$coverIconTextColor: var(--sulu-n0);
 $mediaCardBorderRadius: var(--sulu-radius-lg);
 $downloadButtonBackgroundColor: $headerBackgroundColor;
 $downloadButtonBackgroundColorHover: var(--sulu-n50);

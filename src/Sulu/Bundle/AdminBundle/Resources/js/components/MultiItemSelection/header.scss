@@ -4,7 +4,7 @@ $labelTextColor: var(--sulu-n700);
 
 /* the header of a field has the same fill as the toolbar of the text editor */
 $contentBackgroundColor: var(--sulu-surface-field-header);
-$borderColor: var(--sulu-border-control);
+$borderColor: var(--sulu-border-container);
 
 .header {
     display: flex;

@@ -3,8 +3,8 @@
 $height: 36px;
 $darkHeight: 34px;
 $fontSize: 14px;
-$color: $black;
-$backgroundColor: $white;
+$color: var(--sulu-n900);
+$backgroundColor: var(--sulu-n0);
 $borderSize: 1px;
 $borderColor: var(--sulu-border-control);
 $borderRadius: var(--sulu-radius-md);
@@ -14,15 +14,15 @@ $hoverBorderColor: var(--sulu-n700);
 $focusBorderColor: var(--sulu-border-focus);
 $focusShadow: var(--sulu-shadow-focus);
 
-$disabledColor: $gray;
-$disabledBackgroundColor: $wildSand;
+$disabledColor: var(--sulu-n500);
+$disabledBackgroundColor: var(--sulu-n50);
 
 $darkBorderRadius: var(--sulu-radius-md);
 
 /* light in toolbars, the field frame colour inside a form field (e.g. the type select of a block) */
 $darkBorderColor: var(--sulu-field-frame-color, var(--sulu-border-default));
-$darkColor: $black;
-$darkBackgroundColor: $white;
+$darkColor: var(--sulu-n900);
+$darkBackgroundColor: var(--sulu-n0);
 
 .displayValue {
     cursor: pointer;

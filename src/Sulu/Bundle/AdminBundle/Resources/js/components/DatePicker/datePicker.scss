@@ -1,16 +1,16 @@
 @import '../../containers/Application/colors.scss';
 
 $fontColor: $scorpion;
-$backgroundColorActive: $shakespeare;
-$borderColorToday: $blueZodiac;
+$backgroundColorActive: var(--sulu-navy);
+$borderColorToday: var(--sulu-navy);
 $borderColor: var(--sulu-border-default);
-$iconColor: $dustyGray;
+$iconColor: var(--sulu-n500);
 $iconBorderPadding: 5px;
-$placeholderColor: $dustyGray;
+$placeholderColor: var(--sulu-n500);
 $borderWidth: 1px;
 $borderRadius: var(--sulu-radius-md);
 $inputHeight: 36px;
-$inputColor: $black;
+$inputColor: var(--sulu-n900);
 $inputFontSize: 14px;
 
 :global {

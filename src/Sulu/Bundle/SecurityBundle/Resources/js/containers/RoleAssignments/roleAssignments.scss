@@ -1,11 +1,11 @@
 @import 'sulu-admin-bundle/containers/Application/colors.scss';
 
-$roleAssignmentBackgroundColor: $white;
+$roleAssignmentBackgroundColor: var(--sulu-n0);
 
 .role-assignments {
     width: 100%;
     background: $roleAssignmentBackgroundColor;
-    border: 1px solid var(--sulu-border-control);
+    border: 1px solid var(--sulu-border-container);
     border-radius: var(--sulu-radius-md);
     border-spacing: 0;
     overflow: hidden;

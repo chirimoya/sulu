@@ -1,11 +1,13 @@
-$searchResultBackgroundColor: #fff;
+$searchResultBackgroundColor: var(--sulu-n0);
 $searchResultLinkColor: #1a0dab;
 $searchResultUrlColor: #006621;
 $searchResultDescriptionColor: #545454;
 
 .search-result {
     background-color: $searchResultBackgroundColor;
-    padding: 10px;
+    border: 1px solid var(--sulu-border-default);
+    border-radius: var(--sulu-radius-md);
+    padding: var(--sulu-space-12) var(--sulu-space-16);
 }
 
 .title {

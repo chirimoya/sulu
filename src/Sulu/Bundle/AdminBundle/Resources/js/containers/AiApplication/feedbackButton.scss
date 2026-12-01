@@ -7,13 +7,13 @@
 
 .feedback-tab {
     padding: 5px 10px;
-    border-radius: 0 0 10px 10px;
+    border-radius: 0 0 var(--sulu-radius-md) var(--sulu-radius-md);
     cursor: pointer;
     align-items: center;
     font-size: 14px;
     transition: all .12s;
     background-color: var(--sulu-color-primary);
-    color: white;
+    color: var(--sulu-n0);
     width: 130px;
     text-align: center;
     height: 30px;

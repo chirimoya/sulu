@@ -1,11 +1,11 @@
 @import '../../containers/Application/colors.scss';
 
-$chipPrimaryBackgroundColor: $shakespeare;
-$chipPrimaryColor: $white;
+$chipPrimaryBackgroundColor: var(--sulu-navy);
+$chipPrimaryColor: var(--sulu-n0);
 $chipSecondaryBackgroundColor: var(--sulu-n100);
-$chipSecondaryColor: $black;
-$chipDisabledBackgroundColor: $silver;
-$chipDisabledColor: $gray;
+$chipSecondaryColor: var(--sulu-n900);
+$chipDisabledBackgroundColor: var(--sulu-n300);
+$chipDisabledColor: var(--sulu-n500);
 
 .chip {
     border: none;

@@ -5,11 +5,11 @@ $toolbarButtonHeight: 34px;
 
 $toolbarBackgroundLightColor: var(--sulu-surface-toolbar);
 $toolbarBorderColor: var(--sulu-border-default);
-$toolbarBackgroundDarkColor: $blueZodiac;
-$shadowColor: $silver;
-$toolbarShadow: 2px 6px 12px 0 rgba($shadowColor, .5);
-$itemsBackgroundColor: $alabaster;
-$itemsContainerBorderColor: $gallery;
+$toolbarBackgroundDarkColor: var(--sulu-navy);
+$shadowColor: var(--sulu-n300);
+$toolbarShadow: var(--sulu-shadow-toolbar);
+$itemsBackgroundColor: var(--sulu-n50);
+$itemsContainerBorderColor: var(--sulu-border-hairline);
 
 $itemsContainerBorder: 1px $itemsContainerBorderColor solid;
 $dividerColor: var(--sulu-border-default);

@@ -1,6 +1,6 @@
 @import 'sulu-admin-bundle/containers/Application/colors.scss';
 
-$actionTextColor: $black;
+$actionTextColor: var(--sulu-n900);
 
 .icon {
     margin-right: 10px;

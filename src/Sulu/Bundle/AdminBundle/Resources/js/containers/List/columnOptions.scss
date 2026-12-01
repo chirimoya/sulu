@@ -3,7 +3,7 @@
 
 $dragBoxShadowColor: rgba($black, .1);
 
-$optionColor: $black;
+$optionColor: var(--sulu-n900);
 $optionBackgroundColor: var(--sulu-n50);
 
 $optionDisabledColor: var(--sulu-text-muted);

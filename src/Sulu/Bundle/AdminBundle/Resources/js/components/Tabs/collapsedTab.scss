@@ -1,6 +1,6 @@
 @import '../../containers/Application/colors.scss';
 
-$collapsedTabTextColor: $black;
+$collapsedTabTextColor: var(--sulu-n900);
 $collapsedTabBackgroundColorActive: var(--sulu-n50);
 
 .collapsed-tab {

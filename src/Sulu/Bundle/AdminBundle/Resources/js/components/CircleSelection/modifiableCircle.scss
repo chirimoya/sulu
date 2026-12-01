@@ -1,7 +1,7 @@
 @import '../../containers/Application/colors.scss';
 
 $backgroundColor: rgba($black, .6);
-$borderColor: $white;
+$borderColor: var(--sulu-n0);
 $borderSize: 2px;
 $backgroundColorFilled: $white;
 $backgroundColorFilledDisabled: rgba($backgroundColorFilled, .6);

@@ -1,7 +1,7 @@
 @import '../Application/colors.scss';
 @import '../Application/variables.scss';
 
-$loginTextColor: $black;
+$loginTextColor: var(--sulu-n900);
 $borderColor: var(--sulu-border-default);
 $formContainerBackgroundColor: var(--sulu-surface-card);
 

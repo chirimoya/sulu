@@ -19,6 +19,6 @@ $badgeSuccessColor: $mantis;
 
     &.error {
         background-color: rgba($persianRed, .12);
-        color: $persianRed;
+        color: var(--sulu-err);
     }
 }

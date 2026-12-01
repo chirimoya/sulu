@@ -76,7 +76,7 @@ $itemHeight: 40px;
     background-color: var(--sulu-n0);
     border: 1px solid var(--sulu-border-default);
     border-radius: var(--sulu-radius-md);
-    box-shadow: 0 1px 1px rgb(31 30 28 / 4%);
+    box-shadow: var(--sulu-shadow-control);
     color: $itemButtonColor;
     height: $itemButtonSize;
     width: $itemButtonSize;

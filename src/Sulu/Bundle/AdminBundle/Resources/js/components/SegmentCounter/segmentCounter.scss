@@ -1,7 +1,7 @@
 @import '../../containers/Application/colors.scss';
 
 $segmentCounterColor: var(--sulu-text-muted);
-$segmentCounterExceededColor: $persianRed;
+$segmentCounterExceededColor: var(--sulu-err);
 
 .segment-counter {
     color: $segmentCounterColor;

@@ -56,6 +56,7 @@
     --sulu-surface-hover: var(--sulu-n100);
     --sulu-surface-selected: var(--sulu-n150);
     --sulu-surface-backdrop: rgb(17 24 34 / 38%);
+    --sulu-surface-backdrop-strong: rgb(17 24 34 / 78%);
     --sulu-text-body: var(--sulu-n900);
     --sulu-text-heading: var(--sulu-n900);
     --sulu-text-subheading: var(--sulu-n700);
@@ -69,6 +70,7 @@
     --sulu-text-toolbar: var(--sulu-n900);
     --sulu-border-default: var(--sulu-n200);
     --sulu-border-control: var(--sulu-ctl);
+    --sulu-border-container: var(--sulu-n300);
     --sulu-border-subtle: var(--sulu-n200);
     --sulu-border-hairline: #efece6;
     --sulu-border-strong: var(--sulu-ctl);
@@ -97,9 +99,11 @@
     --sulu-radius-round: 50%;
 
     /* Shadow */
-    --sulu-shadow-focus: 0 0 0 3px rgb(17 42 70 / 12%);
+    --sulu-color-focus-ring: rgb(17 42 70 / 12%);
+    --sulu-shadow-focus: 0 0 0 3px var(--sulu-color-focus-ring);
     --sulu-shadow-selected: 0 0 0 3px rgb(17 42 70 / 8%);
     --sulu-shadow-raised: 0 8px 24px rgb(0 0 0 / 16%);
+    --sulu-shadow-control: 0 1px 1px rgb(31 30 28 / 4%);
     --sulu-shadow-knob: 0 1px 2px rgb(0 0 0 / 20%);
     --sulu-shadow-menu: 0 8px 24px rgb(31 30 28 / 14%);
     --sulu-shadow-popover: 0 8px 24px rgb(0 0 0 / 16%);

@@ -1,12 +1,12 @@
 @import '../../containers/Application/colors.scss';
 
 $optionTextLightColor: var(--sulu-color-ink);
-$optionTextDarkColor: $white;
-$optionTextLightColorDisabled: $silver;
-$optionTextDarkColorDisabled: $stormGray;
+$optionTextDarkColor: var(--sulu-n0);
+$optionTextLightColorDisabled: var(--sulu-n300);
+$optionTextDarkColorDisabled: var(--sulu-n500);
 $optionTextLightColorActive: var(--sulu-color-ink);
 $optionBackgroundLightColorActive: var(--sulu-n50);
-$optionTextDarkColorActive: $white;
+$optionTextDarkColorActive: var(--sulu-n0);
 
 .light {
     color: $optionTextLightColor;

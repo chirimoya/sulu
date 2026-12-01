@@ -1,6 +1,6 @@
 @import '../../containers/Application/colors.scss';
 
-$arrowMenuBackgroundColor: $white;
+$arrowMenuBackgroundColor: var(--sulu-n0);
 $arrowMenuBoxShadow: var(--sulu-shadow-arrow-menu);
 
 .arrowMenuContainer {
@@ -23,8 +23,8 @@ $arrowMenuBoxShadow: var(--sulu-shadow-arrow-menu);
     min-width: 200px;
 
     &.dark {
-        background-color: $blueZodiac;
-        color: $white;
+        background-color: var(--sulu-navy);
+        color: var(--sulu-n0);
     }
 }
 
@@ -53,7 +53,7 @@ $arrowMenuBoxShadow: var(--sulu-shadow-arrow-menu);
         border-bottom: 15px solid $arrowMenuBackgroundColor;
 
         &.dark {
-            border-bottom-color: $blueZodiac;
+            border-bottom-color: var(--sulu-navy);
         }
     }
 
@@ -64,7 +64,7 @@ $arrowMenuBoxShadow: var(--sulu-shadow-arrow-menu);
         border-top: 15px solid $arrowMenuBackgroundColor;
 
         &.dark {
-            border-top-color: $blueZodiac;
+            border-top-color: var(--sulu-navy);
         }
     }
 }

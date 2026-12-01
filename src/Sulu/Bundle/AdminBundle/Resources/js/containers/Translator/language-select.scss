@@ -7,12 +7,12 @@
     max-width: 100%;
     height: 34px;
     padding: 0 12px;
-    background: $white;
+    background: var(--sulu-n0);
     border: 1px solid var(--sulu-border-default);
     border-radius: var(--sulu-radius-md);
     font-family: inherit;
     font-size: 13px;
-    color: $mineShaft;
+    color: var(--sulu-n900);
     cursor: pointer;
 }
 
@@ -42,7 +42,7 @@
     display: flex;
     flex-direction: column;
     padding: 16px;
-    background: $white;
+    background: var(--sulu-n0);
     border: 1px solid var(--sulu-border-default);
     border-radius: var(--sulu-radius-lg);
     box-shadow: var(--sulu-shadow-menu);
@@ -86,7 +86,7 @@
     border: 0;
     font-family: inherit;
     font-size: 13px;
-    color: $mineShaft;
+    color: var(--sulu-n900);
     text-align: left;
     cursor: pointer;
 
