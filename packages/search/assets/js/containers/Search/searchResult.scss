@@ -1,6 +1,6 @@
 @import 'sulu-admin-bundle/containers/Application/colors.scss';
 
-$searchResultBackgroundColor: $white;
+$searchResultBackgroundColor: var(--sulu-n0);
 $searchResultBorderColor: var(--sulu-border-default);
 $searchResultBorderColorHover: var(--sulu-border-control);
 $searchResultBorderRadius: var(--sulu-radius-lg);

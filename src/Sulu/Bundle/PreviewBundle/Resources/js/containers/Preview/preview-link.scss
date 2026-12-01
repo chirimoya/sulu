@@ -9,7 +9,7 @@
 }
 
 .label {
-    color: $silver;
+    color: var(--sulu-n300);
     display: block;
     font-size: 13px;
     font-weight: 500;
@@ -40,7 +40,7 @@
 }
 
 .revoke-button {
-    color: $white;
+    color: var(--sulu-n0);
     font-size: 13px;
     padding: 0;
     text-decoration: underline;
@@ -49,6 +49,6 @@
     cursor: pointer;
 
     &:hover {
-        color: $silver;
+        color: var(--sulu-n300);
     }
 }

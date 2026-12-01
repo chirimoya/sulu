@@ -1,8 +1,8 @@
 @import 'sulu-admin-bundle/containers/Application/colors.scss';
 
-$dropzoneBorderColor: $white;
-$dropzoneBackgroundColor: rgb(17 24 34 / 78%);
-$dropAreaInfoColor: $white;
+$dropzoneBorderColor: var(--sulu-n0);
+$dropzoneBackgroundColor: var(--sulu-surface-backdrop-strong);
+$dropAreaInfoColor: var(--sulu-n0);
 
 .dropzone-overlay {
     position: fixed;

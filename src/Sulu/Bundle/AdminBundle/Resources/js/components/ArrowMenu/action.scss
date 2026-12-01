@@ -2,7 +2,7 @@
 
 $hoverBackgroundColor: var(--sulu-n50);
 $fontColor: $black;
-$disabledColor: $silver;
+$disabledColor: var(--sulu-n300);
 
 .action {
     background: transparent;

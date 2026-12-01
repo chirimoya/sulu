@@ -10,11 +10,11 @@
 }
 
 .addButtonContainer {
-    text-align: center;
+    text-align: left;
 }
 
 .addButton {
-    margin: 0 5px;
+    margin: 0 10px 0 0;
 }
 
 .addButtonDivider {
@@ -24,9 +24,13 @@
     margin-bottom: 0;
     height: 0;
 
+    /* the button between two blocks stays in the middle, on the left it would cover the handle of the block */
+    text-align: center;
+
     .addButton {
+        margin: 0 5px;
         transform: translateY(calc(-50% - $blockMarginBottom / 2));
-        box-shadow: 0 2px 8px rgb(31 30 28 / 12%);
+        box-shadow: var(--sulu-shadow-menu);
         visibility: hidden;
     }
 

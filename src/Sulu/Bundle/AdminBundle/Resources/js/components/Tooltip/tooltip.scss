@@ -7,9 +7,9 @@
 }
 
 .tooltip {
-    background: $black;
+    background: var(--sulu-n900);
     border-radius: var(--sulu-radius-sm);
-    color: $white;
+    color: var(--sulu-n0);
     font-weight: 500;
     font-size: 12px;
     line-height: 16px;
@@ -27,7 +27,7 @@
         margin-left: -6px;
         border-width: 4px 6px 0 6px;
         border-style: solid;
-        border-color: $black transparent transparent transparent;
+        border-color: var(--sulu-n900) transparent transparent transparent;
     }
 }
 
@@ -42,6 +42,6 @@
         margin-left: -6px;
         border-width: 0 6px 4px 6px;
         border-style: solid;
-        border-color: transparent transparent $black transparent;
+        border-color: transparent transparent var(--sulu-n900) transparent;
     }
 }

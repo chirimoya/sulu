@@ -1,6 +1,6 @@
 @import '../Application/colors.scss';
 
-$sidebarBorderColor: $silver;
+$sidebarBorderColor: var(--sulu-n300);
 
 .sidebar {
     border-left: 1px $sidebarBorderColor solid;

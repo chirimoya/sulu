@@ -1,7 +1,7 @@
 @import '../../containers/Application/colors.scss';
 
-$cardBackgroundColor: $white;
-$cardBorderColor: var(--sulu-border-control);
+$cardBackgroundColor: var(--sulu-n0);
+$cardBorderColor: var(--sulu-border-container);
 
 .card {
     background-color: $cardBackgroundColor;

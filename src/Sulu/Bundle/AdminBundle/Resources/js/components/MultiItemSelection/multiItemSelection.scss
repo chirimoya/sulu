@@ -1,8 +1,8 @@
 @import '../../containers/Application/colors.scss';
 
-$listBorderColor: var(--sulu-border-control);
+$listBorderColor: var(--sulu-border-container);
 $listBorderRadius: var(--sulu-radius-md);
-$listElementBackgroundColor: $white;
+$listElementBackgroundColor: var(--sulu-n0);
 $listElementBorderBottomColor: var(--sulu-border-hairline);
 $listElementDragBoxShadowColor: rgba($black, .1);
 

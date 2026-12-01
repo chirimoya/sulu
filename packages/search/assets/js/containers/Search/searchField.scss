@@ -1,7 +1,7 @@
 @import 'sulu-admin-bundle/containers/Application/colors.scss';
 
-$searchFieldBackgroundColor: $white;
-$searchFieldIndexButtonColor: $white;
+$searchFieldBackgroundColor: var(--sulu-n0);
+$searchFieldIndexButtonColor: var(--sulu-n0);
 $searchFieldIndexButtonBackgroundColor: var(--sulu-color-primary);
 $searchFieldBorderRadius: var(--sulu-radius-md);
 $searchFieldBorderColor: var(--sulu-border-control);
@@ -77,7 +77,7 @@ $searchFieldHintColor: var(--sulu-text-muted);
     width: 20px;
     height: 20px;
     border: 1px solid;
-    border-radius: 10px;
+    border-radius: var(--sulu-radius-round);
     flex-shrink: 0;
     display: flex;
     justify-content: center;

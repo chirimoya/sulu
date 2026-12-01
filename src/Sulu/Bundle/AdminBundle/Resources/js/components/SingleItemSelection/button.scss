@@ -1,8 +1,8 @@
 @import '../../containers/Application/colors.scss';
 @import './variables.scss';
 
-$singleItemSelectionButtonBackgroundColor: $white;
-$singleItemSelectionButtonColor: $dustyGray;
+$singleItemSelectionButtonBackgroundColor: var(--sulu-n0);
+$singleItemSelectionButtonColor: var(--sulu-n500);
 $singleItemSelectionButtonActiveColor: var(--sulu-color-ink);
 $singleItemSelectionButtonActiveBackgroundColor: var(--sulu-surface-hover);
 

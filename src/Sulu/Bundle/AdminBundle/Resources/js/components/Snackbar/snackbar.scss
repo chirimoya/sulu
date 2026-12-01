@@ -2,14 +2,14 @@
 
 $snackbarHeight: 40px;
 
-$snackbarErrorColor: $white;
-$snackbarErrorBackgroundColor: $persianRed;
-$snackbarWarningColor: $blueZodiac;
-$snackbarWarningBackgroundColor: $gold;
-$snackbarInfoColor: $white;
-$snackbarInfoBackgroundColor: $blueZodiac;
-$snackbarSuccessColor: $white;
-$snackbarSuccessBackgroundColor: $mantis;
+$snackbarErrorColor: var(--sulu-n0);
+$snackbarErrorBackgroundColor: var(--sulu-err);
+$snackbarWarningColor: var(--sulu-navy);
+$snackbarWarningBackgroundColor: var(--sulu-warn);
+$snackbarInfoColor: var(--sulu-n0);
+$snackbarInfoBackgroundColor: var(--sulu-navy);
+$snackbarSuccessColor: var(--sulu-n0);
+$snackbarSuccessBackgroundColor: var(--sulu-ok);
 $snackbarFloatingColor: var(--sulu-n0);
 $snackbarFloatingBackgroundColor: var(--sulu-surface-popover-dark);
 
@@ -139,14 +139,14 @@ $snackbarFloatingBackgroundColor: var(--sulu-surface-popover-dark);
     }
 
     &.error .icon {
-        color: #ef8a84;
+        color: var(--sulu-color-error);
     }
 
     &.warning .icon {
-        color: #e0a94f;
+        color: var(--sulu-color-warning);
     }
 
     &.success .icon {
-        color: #6fc08a;
+        color: var(--sulu-color-success);
     }
 }

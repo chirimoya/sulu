@@ -6,7 +6,7 @@ $mutedColor: var(--sulu-n700);
 $activeColor: var(--sulu-color-ink);
 $activeBackgroundColor: var(--sulu-surface-nav-active);
 $hoverColor: var(--sulu-color-ink);
-$hoverBackgroundColor: rgb(31 30 28 / 5%);
+$hoverBackgroundColor: var(--sulu-n150);
 $childHeight: 30px;
 
 .item {

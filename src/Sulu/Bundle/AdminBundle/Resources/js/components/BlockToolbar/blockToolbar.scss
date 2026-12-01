@@ -2,7 +2,7 @@
 
 .container {
     align-items: center;
-    background: $white;
+    background: var(--sulu-n0);
     border-radius: var(--sulu-radius-md);
     display: flex;
     padding: 10px 20px;
@@ -44,7 +44,7 @@
 }
 
 .selected {
-    color: $doveGray;
+    color: var(--sulu-n500);
     font-size: 13px;
 }
 
@@ -85,7 +85,7 @@
 }
 
 .actionButtonDisabled {
-    color: $silver;
+    color: var(--sulu-n300);
     cursor: default;
 }
 

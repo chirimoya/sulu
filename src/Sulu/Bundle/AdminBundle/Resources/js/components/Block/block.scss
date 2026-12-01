@@ -1,7 +1,7 @@
 @import '../../containers/Application/colors.scss';
 
 $blockBackgroundColor: var(--sulu-surface-card);
-$blockBorderColor: var(--sulu-border-control);
+$blockBorderColor: var(--sulu-border-container);
 $blockSeparatorColor: var(--sulu-border-hairline);
 $blockHandleColor: var(--sulu-n400);
 $blockHandleBackgroundColor: var(--sulu-n50);
@@ -88,7 +88,9 @@ $blockPadding: 20px;
 .children {
     font-size: 14px;
     line-height: 18px;
-    margin: $blockPadding;
+
+    /* the form inside pulls its last field 6px into the margin, the gap below it should equal the other sides */
+    margin: $blockPadding $blockPadding calc($blockPadding + 6px);
 }
 
 .header {

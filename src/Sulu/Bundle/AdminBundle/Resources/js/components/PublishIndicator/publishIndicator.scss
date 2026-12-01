@@ -1,9 +1,9 @@
 @import '../../containers/Application/colors.scss';
 
-$indicatorDraftBackgroundColor: $silver;
-$indicatorReviewBackgroundColor: $gold;
-$indicatorPublishedBackgroundColor: $mantis;
-$indicatorBorderColor: $white;
+$indicatorDraftBackgroundColor: var(--sulu-n300);
+$indicatorReviewBackgroundColor: var(--sulu-warn);
+$indicatorPublishedBackgroundColor: var(--sulu-ok);
+$indicatorBorderColor: var(--sulu-n0);
 $indicatorDimension: 18px;
 $indicatorOverlap: 10px;
 

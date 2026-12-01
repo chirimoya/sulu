@@ -1,9 +1,9 @@
 @import '../../containers/Application/colors.scss';
 
 $radius: 8px;
-$primaryColor: $blueZodiac;
-$secondaryColor: $white;
-$disabledColor: $silver;
+$primaryColor: var(--sulu-navy);
+$secondaryColor: var(--sulu-n0);
+$disabledColor: var(--sulu-n300);
 $borderColor: var(--sulu-border-control);
 
 .radio {

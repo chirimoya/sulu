@@ -2,15 +2,15 @@
 
 $itemColor: var(--sulu-n700);
 $itemBorderColor: var(--sulu-border-control);
-$itemBackgroundColor: $white;
+$itemBackgroundColor: var(--sulu-n0);
 
-$itemBackgroundColorSelected: $shakespeare;
-$itemColorSelected: $white;
+$itemBackgroundColorSelected: var(--sulu-navy);
+$itemColorSelected: var(--sulu-n0);
 
-$itemColorDisabled: $silver;
-$itemBorderColorDisabled: $silver;
-$itemColorDisabledSelected: $white;
-$itemBackgroundColorDisabledSelected: $silver;
+$itemColorDisabled: var(--sulu-n300);
+$itemBorderColorDisabled: var(--sulu-n300);
+$itemColorDisabledSelected: var(--sulu-n0);
+$itemBackgroundColorDisabledSelected: var(--sulu-n300);
 
 .item {
     align-items: center;

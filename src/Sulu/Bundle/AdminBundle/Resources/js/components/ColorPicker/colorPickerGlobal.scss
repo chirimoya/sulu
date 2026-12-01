@@ -4,7 +4,7 @@ $fontColor: $scorpion;
 $borderColor: var(--sulu-border-default);
 $borderWidth: 1px;
 $borderRadius: var(--sulu-radius-md);
-$inputColor: $black;
+$inputColor: var(--sulu-n900);
 
 :global {
     .sketch-picker {

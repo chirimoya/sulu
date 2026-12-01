@@ -19,7 +19,7 @@ $cellPaddingVertical: calc(($rowHeight - $inputHeight - 2 * $cellBorderWidth) / 
     max-width: none;
     overflow: visible;
     white-space: normal;
-    color: $mineShaft;
+    color: var(--sulu-n900);
 }
 
 .fieldCell.fieldCell {

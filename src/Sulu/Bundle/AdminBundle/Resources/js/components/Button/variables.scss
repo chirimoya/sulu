@@ -1,5 +1,5 @@
 @import '../../containers/Application/colors.scss';
 
-$iconDisabledColor: $silver;
-$iconBorderColor: $doveGray;
-$iconBorderRadius: 8px;
+$iconDisabledColor: var(--sulu-n300);
+$iconBorderColor: var(--sulu-n500);
+$iconBorderRadius: var(--sulu-radius-md);

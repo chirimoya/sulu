@@ -1,9 +1,9 @@
 @import '../../containers/Application/colors.scss';
 
 $length: 16px;
-$primaryColor: $blueZodiac;
-$secondaryColor: $white;
-$disabledColor: $silver;
+$primaryColor: var(--sulu-navy);
+$secondaryColor: var(--sulu-n0);
+$disabledColor: var(--sulu-n300);
 $borderColor: var(--sulu-border-control);
 $borderRadius: var(--sulu-radius-sm);
 
@@ -17,7 +17,7 @@ $borderRadius: var(--sulu-radius-sm);
     input:checked + span {
         background: $primaryColor;
         border-color: $primaryColor;
-        color: $white;
+        color: var(--sulu-n0);
     }
 }
 
@@ -74,6 +74,6 @@ $borderRadius: var(--sulu-radius-sm);
 
     input:disabled:checked + span {
         background: $disabledColor;
-        color: $white;
+        color: var(--sulu-n0);
     }
 }

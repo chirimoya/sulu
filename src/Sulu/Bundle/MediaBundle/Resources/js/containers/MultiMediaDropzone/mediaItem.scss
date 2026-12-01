@@ -1,8 +1,8 @@
 @import 'sulu-admin-bundle/containers/Application/colors.scss';
 
 $mediaItemBorderWidth: 3px;
-$mediaItemBorderColor: $white;
-$mediaItemBackgroundColor: $white;
+$mediaItemBorderColor: var(--sulu-n0);
+$mediaItemBackgroundColor: var(--sulu-n0);
 
 .media-item {
     position: relative;

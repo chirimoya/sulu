@@ -1,6 +1,6 @@
 @import '../../containers/Application/colors.scss';
 
-$titleColor: $black;
+$titleColor: var(--sulu-n900);
 
 .section {
     padding: var(--sulu-space-8);

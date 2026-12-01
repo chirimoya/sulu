@@ -1,12 +1,12 @@
 @import '../../containers/Application/colors.scss';
 
 $popoverBackgroundLightColor: var(--sulu-surface-popover);
-$popoverBackgroundDarkColor: $mirage;
-$popoverTextLightColor: $blueZodiac;
-$popoverTextDarkColor: $white;
-$popoverTextLightColorDisabled: $silver;
-$popoverTextDarkColorDisabled: $stormGray;
-$popoverShadowColor: $silver;
+$popoverBackgroundDarkColor: var(--sulu-n900);
+$popoverTextLightColor: var(--sulu-navy);
+$popoverTextDarkColor: var(--sulu-n0);
+$popoverTextLightColorDisabled: var(--sulu-n300);
+$popoverTextDarkColorDisabled: var(--sulu-n500);
+$popoverShadowColor: var(--sulu-n300);
 
 .popover {
     position: relative;

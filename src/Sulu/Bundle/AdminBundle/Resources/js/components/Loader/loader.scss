@@ -1,6 +1,6 @@
 @import '../../containers/Application/colors.scss';
 
-$color: $scorpion;
+$color: var(--sulu-n700);
 
 .spinner {
     position: relative;

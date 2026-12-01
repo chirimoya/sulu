@@ -1,10 +1,10 @@
 @import '../../containers/Application/colors.scss';
 
-$chainExpertColor: $blueZodiac;
-$chainUserColor: $pickledBluewood;
-$chainSuccessColor: $mantis;
-$chainSystemColor: $dustyGray;
-$chainToolColor: $stormGray;
+$chainExpertColor: var(--sulu-navy);
+$chainUserColor: var(--sulu-navy-700);
+$chainSuccessColor: var(--sulu-ok);
+$chainSystemColor: var(--sulu-n500);
+$chainToolColor: var(--sulu-n500);
 
 .request-log {
     height: 100%;
@@ -29,7 +29,7 @@ $chainToolColor: $stormGray;
 .detail-error {
     margin: 0;
     font-size: 14px;
-    color: $persianRed;
+    color: var(--sulu-err);
 }
 
 .facts-card {
@@ -39,7 +39,7 @@ $chainToolColor: $stormGray;
     padding: 24px;
     border: 1px solid var(--sulu-border-default);
     border-radius: var(--sulu-radius-lg);
-    background-color: $white;
+    background-color: var(--sulu-n0);
 }
 
 .identity {
@@ -86,7 +86,7 @@ $chainToolColor: $stormGray;
 
 .divider {
     height: 1px;
-    background-color: $alto;
+    background-color: var(--sulu-n200);
 }
 
 .facts {
@@ -150,7 +150,7 @@ $chainToolColor: $stormGray;
     & + & {
         margin-top: 24px;
         padding-top: 24px;
-        border-top: 1px solid $alto;
+        border-top: 1px solid var(--sulu-n200);
     }
 }
 
@@ -186,7 +186,7 @@ $chainToolColor: $stormGray;
     border: 1px solid var(--sulu-border-default);
     border-left: 3px solid var(--chain-color);
     border-radius: var(--sulu-radius-lg);
-    background-color: $white;
+    background-color: var(--sulu-n0);
 
     &.expert {
         --chain-color: $chainExpertColor;
@@ -221,7 +221,7 @@ $chainToolColor: $stormGray;
     height: 20px;
     border-radius: var(--sulu-radius-round);
     background-color: var(--chain-color);
-    color: $white;
+    color: var(--sulu-n0);
     font-size: 12px;
     font-weight: 600;
 }
@@ -249,7 +249,7 @@ $chainToolColor: $stormGray;
     padding: 14px 16px;
     border: 1px solid var(--sulu-border-default);
     border-radius: var(--sulu-radius-md);
-    background-color: $alabaster;
+    background-color: var(--sulu-n50);
     color: var(--sulu-text-heading);
     font-size: 13px;
     line-height: 20px;

@@ -86,7 +86,7 @@ $cardInset: 20px;
     }
 
     td.labelCell {
-        color: $mineShaft;
+        color: var(--sulu-n900);
     }
 
     /* no width: the field columns split what the label column leaves */
@@ -135,6 +135,6 @@ $cardInset: 20px;
     &:hover:not(:disabled) {
         background: var(--sulu-n50);
         border-color: var(--sulu-border-control);
-        color: $mineShaft;
+        color: var(--sulu-n900);
     }
 }

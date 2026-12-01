@@ -1,13 +1,13 @@
 @import '../../Application/colors.scss';
 
-$linkSelectionBackgroundColor: $white;
+$linkSelectionBackgroundColor: var(--sulu-n0);
 $linkSelectionBorderColor: var(--sulu-border-control);
-$linkSelectionButtonColor: $dustyGray;
-$linkSelectionInputColor: $black;
-$linkSelectionErrorBorderColor: $persianRed;
+$linkSelectionButtonColor: var(--sulu-n500);
+$linkSelectionInputColor: var(--sulu-n900);
+$linkSelectionErrorBorderColor: var(--sulu-err);
 
-$linkSelectionInputDisabledColor: $gray;
-$linkSelectionInputDisabledBackgroundColor: $wildSand;
+$linkSelectionInputDisabledColor: var(--sulu-n500);
+$linkSelectionInputDisabledBackgroundColor: var(--sulu-n50);
 
 .link {
     display: flex;

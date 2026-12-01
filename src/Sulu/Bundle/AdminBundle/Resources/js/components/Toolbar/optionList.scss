@@ -2,8 +2,8 @@
 @import './variables.scss';
 
 $optionListBackgroundLightColor: var(--sulu-surface-popover);
-$optionListBackgroundDarkColor: $mirage;
-$optionListShadowColor: $silver;
+$optionListBackgroundDarkColor: var(--sulu-n900);
+$optionListShadowColor: var(--sulu-n300);
 
 .light {
     background-color: $optionListBackgroundLightColor;

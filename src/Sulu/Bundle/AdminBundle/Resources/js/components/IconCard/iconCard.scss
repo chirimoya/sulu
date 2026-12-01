@@ -1,6 +1,6 @@
 @import 'sulu-admin-bundle/containers/Application/colors.scss';
 
-$iconsTextColor: #1f1e1c;
+$iconsTextColor: var(--sulu-text-body);
 
 .icon-card {
     width: 25%;

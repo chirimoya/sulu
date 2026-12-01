@@ -1,6 +1,6 @@
 @import 'sulu-admin-bundle/containers/Application/colors.scss';
 
-$teaserSelectionMediaEditColor: $white;
+$teaserSelectionMediaEditColor: var(--sulu-n0);
 $teaserSelectionMediaHoverBackgroundColor: rgba($black, .5);
 
 $teaserSelectionMediaHeight: 25px;

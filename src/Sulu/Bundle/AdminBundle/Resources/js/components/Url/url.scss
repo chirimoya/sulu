@@ -1,14 +1,14 @@
 @import '../../containers/Application/colors.scss';
 
-$urlBackgroundColor: $white;
+$urlBackgroundColor: var(--sulu-n0);
 $urlBorderColor: var(--sulu-border-control);
-$urlButtonColor: $dustyGray;
-$urlInputColor: $black;
-$urlErrorBorderColor: $persianRed;
+$urlButtonColor: var(--sulu-n500);
+$urlInputColor: var(--sulu-n900);
+$urlErrorBorderColor: var(--sulu-err);
 $urlHeight: 36px;
 $urlBorderWidth: 1px;
-$urlInputDisabledColor: $gray;
-$urlInputDisabledBackgroundColor: $wildSand;
+$urlInputDisabledColor: var(--sulu-n500);
+$urlInputDisabledBackgroundColor: var(--sulu-n50);
 
 .url {
     display: flex;

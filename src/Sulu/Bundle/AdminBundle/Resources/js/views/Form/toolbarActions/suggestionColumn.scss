@@ -6,14 +6,14 @@
 }
 
 .heading {
-    color: $mineShaft;
+    color: var(--sulu-n900);
     font-size: 15px;
     font-weight: 600;
     margin-bottom: 12px;
 }
 
 .card {
-    background: $white;
+    background: var(--sulu-n0);
     border: 1px solid var(--sulu-border-default);
     border-radius: var(--sulu-radius-lg);
     padding: 24px;

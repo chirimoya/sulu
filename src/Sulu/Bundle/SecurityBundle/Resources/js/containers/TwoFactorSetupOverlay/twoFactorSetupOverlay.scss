@@ -24,14 +24,14 @@
 }
 
 .hint {
-    color: $mineShaft;
+    color: var(--sulu-n900);
     line-height: 20px;
     margin: 0;
 }
 
 .method {
     align-items: flex-start;
-    background: $white;
+    background: var(--sulu-n0);
     border: 1px solid var(--sulu-border-default);
     border-radius: var(--sulu-radius-lg);
     cursor: pointer;
@@ -68,7 +68,7 @@
 }
 
 .method-title {
-    color: $mineShaft;
+    color: var(--sulu-n900);
     font-weight: 600;
 }
 

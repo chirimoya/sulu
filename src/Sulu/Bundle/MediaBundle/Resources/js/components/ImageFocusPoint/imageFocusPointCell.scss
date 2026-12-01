@@ -1,7 +1,7 @@
 @import 'sulu-admin-bundle/containers/Application/colors.scss';
 
-$focusPointColor: $white;
-$focusPointBorderColor: $white;
+$focusPointColor: var(--sulu-n0);
+$focusPointBorderColor: var(--sulu-n0);
 $focusPointBackgroundColor: rgba($black, .5);
 $focusPointBackgroundColorActive: rgba($white, .5);
 

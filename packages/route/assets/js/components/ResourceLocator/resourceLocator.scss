@@ -1,6 +1,6 @@
 @import 'sulu-admin-bundle/containers/Application/colors.scss';
 
-$textColor: $black;
+$textColor: var(--sulu-n900);
 
 .resource-locator {
     display: flex;

@@ -37,7 +37,7 @@ $overlayContentHeight: 436px;
 }
 
 .reject-button {
-    background: $white;
+    background: var(--sulu-n0);
     border-color: var(--sulu-border-default);
     color: var(--sulu-color-ink);
     font-size: 13px;
@@ -46,6 +46,6 @@ $overlayContentHeight: 436px;
     padding: 0 16px;
 
     &:disabled {
-        color: $silverChalice;
+        color: var(--sulu-n400);
     }
 }

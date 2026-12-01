@@ -1,7 +1,7 @@
 @import 'sulu-admin-bundle/containers/Application/colors.scss';
 
-$itemTextColor: $black;
-$itemTextColorActive: $shakespeare;
+$itemTextColor: var(--sulu-n900);
+$itemTextColorActive: var(--sulu-navy);
 $itemBackgroundColorHover: var(--sulu-n50);
 
 .item {

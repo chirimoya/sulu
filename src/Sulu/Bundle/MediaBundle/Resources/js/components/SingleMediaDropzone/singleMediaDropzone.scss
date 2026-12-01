@@ -1,12 +1,12 @@
 @import 'sulu-admin-bundle/containers/Application/colors.scss';
 
-$uploadIconColor: $scorpion;
-$uploadInfoTextColor: $scorpion;
+$uploadIconColor: var(--sulu-n700);
+$uploadInfoTextColor: var(--sulu-n700);
 $uploadIndicatorBackgroundColor: rgba($alabaster, .8);
-$imageBorderColor: var(--sulu-border-control);
-$emptyBackgroundColor: $white;
+$imageBorderColor: var(--sulu-border-container);
+$emptyBackgroundColor: var(--sulu-n0);
 $emptyColor: var(--sulu-n300);
-$errorTextColor: $persianRed;
+$errorTextColor: var(--sulu-err);
 
 /* $dropzoneSize + 2 * $viewPaddingHorizontal because calc doesn't work for media-queries */
 $mediaContainerBreakpoint: 520px;

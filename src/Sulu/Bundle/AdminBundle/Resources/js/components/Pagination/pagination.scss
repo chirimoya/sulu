@@ -1,11 +1,11 @@
 @import '../../containers/Application/colors.scss';
 
-$borderRadius: 4px;
+$borderRadius: var(--sulu-radius-sm);
 $buttonWidth: 34px;
 $paginationColor: var(--sulu-text-muted);
-$buttonBackgroundColor: $wildSand;
-$buttonBorderColor: $scorpion;
-$buttonActiveColor: $blueZodiac;
+$buttonBackgroundColor: var(--sulu-n50);
+$buttonBorderColor: var(--sulu-n700);
+$buttonActiveColor: var(--sulu-navy);
 
 .pagination {
     color: $paginationColor;

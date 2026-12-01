@@ -5,10 +5,9 @@ $primaryBackground: var(--sulu-n50);
 $secondaryBackground: var(--sulu-n50);
 $toolbarBackground: var(--sulu-surface-toolbar);
 $toolbarContentBackground: var(--sulu-surface-app);
-$closeSuccessBackground: #1f883d;
-$borderRadius: 16px;
+$borderRadius: var(--sulu-radius-lg);
 $overlayBorderColor: var(--sulu-border-default);
-$overlayBoxShadow: 0 18px 48px rgb(17 24 34 / 22%), 0 2px 6px rgb(17 24 34 / 8%);
+$overlayBoxShadow: var(--sulu-shadow-overlay);
 $titleColor: var(--sulu-text-heading);
 
 $iconFontSize: 16px;
@@ -114,18 +113,21 @@ $transitionTimingFunction: cubic-bezier(.2, .8, .2, 1);
         /* the application toolbar paints its own bar and shadow, in here it is the plain top row */
         nav {
             background: transparent;
+            border-bottom: 0;
             box-shadow: none;
         }
     }
 
     .close-button {
+        display: flex;
+        align-items: center;
+        padding: 0 var(--sulu-space-12);
         border-left: 1px solid $overlayBorderColor;
     }
 
-    /* the contrast of white on the default success green is too low, see the toolbar actions design */
     .close-button-success button,
     .close-button-success button:hover {
-        background-color: $closeSuccessBackground;
+        background-color: var(--sulu-color-success);
     }
 
     .live-region {
