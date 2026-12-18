@@ -6,7 +6,7 @@
 
 $textEditorFontSize: $baseFontSize;
 $textEditorFontFamily: $baseFontFamily;
-$textEditorTextColor: $mineShaft;
+$textEditorTextColor: var(--sulu-n900);
 $textEditorButtonMinSize: 20px;
 $textEditorBorderRadius: var(--sulu-radius-md);
 $textEditorBackgroundColor: var(--sulu-surface-field-header);
