@@ -23,6 +23,8 @@
     --sulu-n900: #1f1e1c;
     --sulu-ok: #3f8f5a;
     --sulu-warn: #b7791f;
+    --sulu-warn-soft: #fbf3e0;
+    --sulu-warn-line: #ecdcb4;
     --sulu-err: #c2413a;
     --sulu-color-primary: var(--sulu-navy);
     --sulu-color-primary-hover: var(--sulu-navy-700);
@@ -31,6 +33,8 @@
     --sulu-color-success: var(--sulu-ok);
     --sulu-color-warning: var(--sulu-warn);
     --sulu-color-warning-contrast: var(--sulu-n0);
+    --sulu-surface-warning: var(--sulu-warn-soft);
+    --sulu-border-warning: var(--sulu-warn-line);
     --sulu-color-error: var(--sulu-err);
     --sulu-color-error-soft: var(--sulu-err);
     --sulu-color-info: var(--sulu-navy);

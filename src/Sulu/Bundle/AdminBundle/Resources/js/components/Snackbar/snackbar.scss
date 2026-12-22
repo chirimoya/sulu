@@ -4,8 +4,12 @@ $snackbarHeight: 40px;
 
 $snackbarErrorColor: var(--sulu-n0);
 $snackbarErrorBackgroundColor: var(--sulu-err);
-$snackbarWarningColor: var(--sulu-navy);
-$snackbarWarningBackgroundColor: var(--sulu-warn);
+
+/* a warning stays visible for a long time, so it is a soft bar with dark text and only its icon is amber */
+$snackbarWarningColor: var(--sulu-text-body);
+$snackbarWarningBackgroundColor: var(--sulu-surface-warning);
+$snackbarWarningBorderColor: var(--sulu-border-warning);
+$snackbarWarningIconColor: var(--sulu-color-warning);
 $snackbarInfoColor: var(--sulu-n0);
 $snackbarInfoBackgroundColor: var(--sulu-navy);
 $snackbarSuccessColor: var(--sulu-n0);
@@ -100,7 +104,12 @@ $snackbarFloatingBackgroundColor: var(--sulu-surface-popover-dark);
 
 .warning {
     background-color: $snackbarWarningBackgroundColor;
+    border-bottom: 1px solid $snackbarWarningBorderColor;
     color: $snackbarWarningColor;
+
+    .icon {
+        color: $snackbarWarningIconColor;
+    }
 
     .close-button {
         background-color: $snackbarWarningColor;
@@ -135,6 +144,7 @@ $snackbarFloatingBackgroundColor: var(--sulu-surface-popover-dark);
     &.info,
     &.success {
         background-color: $snackbarFloatingBackgroundColor;
+        border-bottom: 0;
         color: $snackbarFloatingColor;
     }
 
