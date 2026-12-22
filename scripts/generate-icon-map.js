@@ -199,6 +199,7 @@ const ICONS = {
     'fa-file-pdf-o': 'file-type-2',
     'fa-file-word-o': 'file-type',
     'fa-bullseye': 'target',
+    'fa-cart-plus': 'shopping-cart',
     'fa-cube': 'box',
     'fa-file-archive-o': 'file-archive',
     'fa-file-audio-o': 'file-music',
